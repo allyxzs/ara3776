@@ -1,0 +1,33 @@
+{
+ "n": 3776,
+ "name": "Deadlines & Countdowns Date Offset Calculator",
+ "function": "adds days across countdown spans from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks",
+ "palette": "#f97316",
+ "layout": "rail",
+ "port": 37760,
+ "defaults": [
+  15.0,
+  90.0,
+  365.0,
+  24.0
+ ],
+ "result": [
+  105.0,
+  0.0,
+  2160.0,
+  12.86
+ ],
+ "inputs": [
+  "Start day-of-year (fixed demo: 15 = Jan 15)",
+  "Days to add",
+  "Year length (365 or 366)",
+  "Hours per day"
+ ],
+ "outputs": [
+  "End day-of-year",
+  "Year boundaries crossed",
+  "Total hours added",
+  "Weeks added"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 #f9731682 16 90 38 90 62 L98 84 H22 L30 62 #f9731630 38 38 16 60 16Z\" fill=\"#f97316\"/><circle cx=\"60\" cy=\"98\" r=\"9\" fill=\"#f97316\"/></svg>"
+}
